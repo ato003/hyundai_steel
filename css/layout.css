@@ -1,0 +1,228 @@
+@charset "utf-8";
+* { margin: 0; padding: 0; box-sizing: border-box; }
+li { list-style: none; }
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; }
+button { cursor: pointer; }
+body { background-color: #fff; color: #333; }
+body,html { height: 100%; }
+
+/* main0 */
+.main0 { width: 100%; height: 100%; position: relative; overflow: hidden; position: relative;  }
+.main0 video { width: 1920px; height: 1080px; position: absolute; left: 50%; translate: -50%; z-index: 9997; }
+.main0 img { position: absolute; left: 50%; translate: -50%; bottom: 60px; z-index: 9998; }
+
+/* popmenu */
+.popmenu { width: 0%; height: 1080px; position: fixed; top: 0; right: 0; right: 0; left: 0; z-index: 9999; overflow: hidden; margin: auto; background-color: #fff; display: none; }
+.popmenu_box { width: 1600px; height: 1080px; margin: auto; position: absolute; top: 0; left: 50%; translate: -50%;  }
+.top { width: 100%; height: 150px; border-bottom: 2px solid #ccc; }
+
+.center { width: 1600px; height: 500px; display: flex; color: #000; }
+.center>div {  margin-top: 60px; margin-right: 85px; }
+.center>div:nth-child(1) { margin-left: 120px; }
+.center>div:nth-child(2) { margin-left: 10px; }
+.center>div:nth-child(3) { margin-left: 40px; }
+.center>div:nth-child(4) { margin-left: -20px; }
+.center>div:nth-child(5) { margin-left: 60px; }
+.center>div h3 { font-size: 20px; margin-bottom: 30px; }
+.center>div h4 { font-weight: normal; line-height: 35px; }
+.sub_menu { display: flex; }
+.sub_menu h5 { font-size: 12px; font-weight: normal; color: #ccc; }
+.sub_menu>div { margin-right: 40px; }
+.sub_menu h6 { font-size: 16px; font-weight: normal; line-height: 35px; }
+.sub_menu h6 img { width: 12px; margin-left: 10px; position: relative; top: 0px; rotate: -45deg; }
+
+.bottom { width: 1600px; height: 300px; border-top: 2px solid #ccc; }
+.bot_menu { display: flex; }
+.bot_menu li { margin-top: 60px; }
+.bot_menu li:nth-child(1) { margin-left: 120px; }
+.bot_menu li:nth-child(2) { margin-left: 90px; }
+.bot_menu li>a { font-size: 20px; font-weight: bold; }
+.bot_menu li>a>img { width: 13px; margin-left: 6px; position: relative; top: -2px; rotate: -45deg; }
+.bot_menu li>div>a { display: flex; margin-top: 15px; }
+.bot_menu li>div>a>p { font-size: 14px; color: #666; height: 50px; padding-top: 5px; line-height: 16px; }
+.bot_menu li>div>a>img { width: 180px; height: 50px; margin-right: 20px; }
+
+
+/* header */
+header { width: 100%; display: flex; position: fixed;/* 포지션 픽스는 좌표가 없으면 위치 할당 x */ left: 0; top: 0; justify-content: space-between; margin-top: 60px; z-index: 99999;   }
+.logo { width: 20%; max-width: 180px; height: 50px; margin-left: 100px; }
+.logo img { width: 100%; }
+.top_right { width: 150px; height: 50px; display: flex; padding-top: 10px; justify-content: start;  }
+.top_right .sound_btn { width: 34px; height: 34px; background: none; border: none; }
+.top_right img { width: 100%; }
+.menu_btn { width: 34px; height: 34px; position: relative; margin-left: 25px; cursor: pointer; overflow: hidden; }
+.menu_btn ul li { width: 34px; height: 3px; background-color: #000; position: absolute; }
+.menu_btn ul li:nth-child(1) { left: 0; top: 6px; }
+.menu_btn ul li:nth-child(2) { left: 0; top: 15px; }
+.menu_btn ul li:nth-child(3) { left: 0; top: 24px; }
+
+/* main_section1 */
+.main_section1 { width: 100%; height: 100%; position: relative; }
+.main_section1 p { position: absolute; left: 100px; top: 400px; font-size: 14px; color: #666; }
+.main_section1 .title_slide1 { width: 600px; height: 80px; position: absolute; left: 100px; top: 415px; overflow: hidden; }
+.main_section1 .title_slide2 { width: 600px; height: 80px; position: absolute; left: 100px; top: 500px; overflow: hidden; }
+.main_section1 .title_slide1 h2 { width: 600px; position: absolute; top: 100px; font-size: 57px; color: #000;  }
+.main_section1 .title_slide2 h2 { width: 600px; position: absolute; top: 100px; font-size: 57px; color: #000;   }
+.main_section1 button { height: 22px; margin-top: 45px; background: none; border: none; font-size: 16px; transition: 0.5s; color: #000; margin-right: 60px; position: absolute; left: 100px; top: 630px; }
+.main_section1 button img {  margin-left: 10px; position: relative; top: 3px;  }
+.main_section1 button:hover { background-color: #E4FFC3; }
+.main_section1 .object1_1 { position: absolute; top:50%; left:50%; margin-top: -600px; margin-left: 10px; width: 629px; height: 600px; right: 255px; transition: 0.5s; opacity: 0; }
+.main_section1 .object1_1 img { position: absolute; top: 0; }
+.main_section1 .object1_1 .light1 { width: 400px; height: 300px; background-color: #FFCB68; border-radius: 500px; transform: scaleY(0.5); filter: blur(30px); position: absolute; bottom: 20px; left: 120px;  }
+.main_section1 .object1_2 { position: absolute; top:50%; left:50%; margin-top: -600px; margin-left: 435px; width: 366px; height: 300px; transition: 0.5s; opacity: 0; }
+.main_section1 .object1_2 img { position: absolute; top: 0; }
+.main_section1 .object1_2 .light2 { width: 250px; height: 150px; background-color: #FFCB68; border-radius: 500px; transform: scaleY(0.5); filter: blur(20px); position: absolute; bottom: -20px; left: 60px; }
+.object1_3 { position: absolute; top:50%; left:50%; margin-top: -495px; margin-left: -450px; }
+.object1_4 { position: absolute; top:50%; left:50%; margin-top: -10px; margin-left: 500px; }
+.object1_5 { position: absolute; top:50%; left:50%; margin-top: 70px; margin-left: -140px; }
+.object1_6 { position: absolute; top:50%; left:50%; margin-top: 130px; margin-left: 80px; z-index: 999; }
+
+/* main_section2 */
+.main_section2 { width: 100%; height: 2000px; position: relative; }
+.main_section2 .section2_wrap { width: 100%; height: 1080px; background-color: #F2F2F2; position: absolute; top:0; left: 0; }
+.main_section2 .bg_white { width: 50%; height: 1080px; background-color: #fff; position: absolute;/*  display: none; */  left: -50%; top: 0; }
+.main_section2 p { position: absolute; left: 100px; top: 235px; font-size: 14px; color: #666; }
+.main_section2 h2 { position: absolute; left: 100px; top: 250px; font-size: 57px; color: #000; }
+.main_section2 .quick1,
+.main_section2 .quick2  { position: absolute; top: 500px; text-align: center; }
+.main_section2>div>a { font-size: 16px; transition: 0.5s; color: #000; }
+.main_section2>a>img { margin-left: 10px; position: relative; top: 5px; }
+.quick1 { left: 100px; }
+.quick2 { left: 370px;  }
+.main_section2 button {  /* height: 22px; */ background: none; border: none; font-size: 16px; transition: 0.5s; color: #000;  }
+.main_section2 button:hover { background-color: #E4FFC3; }
+.main_section2 button img {  margin-left: 10px; position: relative; top: 3px;  }
+.quick1>a img,.quick2>a img { margin-left: 10px; position: relative; top: 3px; }
+.quick1>div>a>img { height: 140px; }
+.quick2>div>a>img { height: 140px; }
+
+.object2_0 { width: 800px; position: absolute; top:50%; left:50%; margin-top: -300px; margin-left: 20px; }
+.object2_1 { width: 350px; position: absolute; top:50%; left:50%; margin-top: 210px; margin-left: -210px; mix-blend-mode:multiply }
+.object2_2 { width: 160px; position: absolute; top:50%; left:50%; margin-top: -200px; margin-left: 80px;  }
+.object2_3 {  width: 260px; position: absolute; top:50%; left:50%; margin-top: 70px; margin-left: 530px; }
+.object2_4 { width: 140px; position: absolute; top:50%; left:50%; margin-top: -140px; margin-left: 650px; }
+
+/* main_section3 */
+.main_section3 { width: 100%; height: 2000px; position: relative; }
+.main_section3 .section3_wrap { width: 100%; height: 1080px; position: absolute; left: 0; top: 0; }
+.section3_wrap>div { display: none; }
+.section3_con1 { width: 100%; height: 1080px; position: absolute; top: 0; left: 0; }
+.left_wrap { width: 730px; position: absolute; top: 50%; left: 50%; margin-top: -420px; margin-left: -800px; }
+.left_wrap .object3_1 { position: absolute; top: 50%; left: 50%; margin-top: 70px; /* 110 */margin-left: 0px;/* 20 */ }
+
+.right_wrap { position: absolute; top: 50%; left: 50%; margin-top: -230px; }
+.right_wrap ul { display: flex; width: 50px; justify-content: space-between; position: absolute; top: -20px;}
+.right_wrap ul li { width: 10px; height: 10px; background-color: #ccc; border-radius: 50px; }
+.right_wrap ul li:hover { cursor: pointer; }
+.right_wrap .title_slide5 { width: 600px; height: 60px; position: absolute; overflow: hidden; }
+.right_wrap .title_slide6 { width: 600px; height: 150px; position: absolute; overflow: hidden; }
+.right_wrap .title_slide5 h2 { width: 600px; color: #000; font-size: 28px; position: absolute; top: 100px; left: 0; }
+.right_wrap .title_slide6 h3 { width: 600px;  color: #000; font-size: 100px; position: absolute; top: 100px; left: -5px; }
+.right_wrap p { width: 600px; color: #000; font-size: 24px; font-weight: normal; position: absolute; top: 170px; }
+.right_wrap .btn_wrap { width: 600px; position: absolute; top: 240px; }
+.right_wrap .btn_wrap button { height: 22px; margin-top: 45px; background: none; border: none; font-size: 15px; transition: 0.5s; color: #000; margin-right: 60px; }
+.right_wrap button img {  margin-left: 10px; position: relative; top: 3px; }
+.right_wrap button.rotate img { rotate: -45deg; }
+.right_wrap button:hover { background-color: #E4FFC3; }
+
+.section3_con2 { width: 100%; height: 1080px; position: absolute; top: 0; left: 0; }
+.section3_con3 { width: 100%; height: 1080px; position: absolute; top: 0; left: 0; }
+.section3_con1 ul li:nth-child(1) { background-color: #000; }
+.section3_con2 ul li:nth-child(2) { background-color: #000; }
+.section3_con3 ul li:nth-child(3) { background-color: #000; }
+
+/* main_section4 */
+.main_section4 { width: 100%; height: 1700px; position: relative;  }
+.round { width: 800px; height: 800px; border-radius: 6000px; position: absolute; top: 50%; left: 50%; translate: -50% -50%; background: url(../images/bg_history.png) center; background-size: 2000px; background-attachment: fixed; transition: width 0.5s , height 0.5s; overflow: hidden; }
+
+/* 스크롤 7100때 위치 */
+.round_light1 { width: 450px; height: 450px; position: absolute; left: 50%; top: 50%; margin-top: -150px; margin-left: -650px; border-radius: 3000px; background-color: #919191; mix-blend-mode: color-dodge;}
+.round_light2 { width: 280px; height: 280px; position: absolute; left: 50%; top: 50%; margin-top: -10px; margin-left: 400px; border-radius: 3000px; background-color: #919191; mix-blend-mode: color-dodge;}
+.round_light3 { width: 190px; height: 190px; position: absolute; left: 50%; top: 50%; margin-top: -330px; margin-left: -750px; border-radius: 3000px; background-color: #919191; mix-blend-mode: color-dodge; }
+
+.round_left { width: 1000px; height: 500px; position: absolute; top: 50%; left: 50%; margin-top: -250px;/* -250 */ margin-left: -700px; overflow: hidden; }
+.left_con { width: 700px; position: absolute; top: 450px;/* 250 */ left: 0; opacity: 0; }
+.round .num_7 { height: 340px; position: absolute; top: 50%; left: 50%; margin-top: -245px;/* -245 */ margin-left: -300px; }
+.round .num_0 { height: 340px; position: absolute; top: 50%; left: 50%; margin-top: -170px;/* -170 */ margin-left: -80px; }
+
+
+.round_right { width: 1000px; height: 400px; position: absolute; top: 50%; left: 50%; margin-top: -200px; /* -200 */ margin-left: -350px;  overflow: hidden; }
+.right_con { width: 700px; position: absolute; top: 400px;/* 200 */ left: 0; opacity: 0; }
+.round p { position: absolute; top: 50%; left: 50%; margin-top: -130px; margin-left: -60px; font-size: 14px; color: #fff; }
+
+.round .title_slide7 { width: 700px; height: 80px; position: absolute; top: 50%; left: 50%; margin-top: -100px; margin-left: -60px; color: #fff; }
+.round .title_slide7 h2 { font-size: 58px; }
+
+.round .title_slide8 {  width: 700px; height: 80px; position: absolute; top: 50%; left: 50%; margin-top: -30px; margin-left: -60px; color: #fff;  }
+.round .title_slide8 h2 { font-size: 58px; }
+
+.round button { position: absolute; top: 50%; left: 50%; margin-top: 110px; margin-left: -60px; background: none; border: none; font-size: 16px; color: #fff; }
+.round button img { margin-left: 10px; position: absolute; top: 4px; }
+
+/* main_section5 */
+.main_section5 { width: 100%; height: 1000px; overflow: hidden; position: relative; background-color: lightgray; margin-top: 1000px; }
+.main_section5>p { position: absolute; top: 280px; left: 100px; font-size: 14px; color: #666; }
+.main_section5>h2 { position: absolute; top: 300px; left: 100px; font-size: 57px; color: #000; }
+.card_roop { width: 4200px; height: 100%; display: flex; align-items: center; margin-top: 130px; }
+.card_roop li { width: 250px; height: 344px; margin-right: 50px; position: relative;  font-size: 18px; font-weight: bold; transition: background-size 0.5s; }
+.card_roop li:last-child { margin-right: 0; }
+.card_roop li a { display: block; width: 250px; height: 344px;  }
+
+.card_roop li:nth-child(1) { background: url(../images/img_ft01.png) center/100% 100%; border-radius: 300px; }
+.card_roop li:nth-child(2) { background: url(../images/img_ft02.png) center/100% 100%; border-radius: 30px; }
+.card_roop li:nth-child(3) { background: url(../images/img_ft03.png) center/100% 100%; border-radius: 300px; }
+.card_roop li:nth-child(4) { background: url(../images/img_ft04.png) center/100% 100%; border-radius: 50px; }
+.card_roop li:nth-child(5) { background: #0073FA }
+.card_roop li:nth-child(6) { background: url(../images/img_ft06.png) center/100% 100%; border-radius: 30px; }
+.card_roop li:nth-child(7) { background: url(../images/img_ft07.png) center/100% 100%; }
+.card_roop li:nth-child(8) { background: url(../images/img_ft01.png) center/100% 100%; border-radius: 300px; }
+.card_roop li:nth-child(9) { background: url(../images/img_ft02.png) center/100% 100%; border-radius: 30px; }
+.card_roop li:nth-child(10) { background: url(../images/img_ft03.png) center/100% 100%; border-radius: 300px; }
+.card_roop li:nth-child(11) { background: url(../images/img_ft04.png) center/100% 100%; border-radius: 50px; }
+.card_roop li:nth-child(12) { background: #0073FA }
+.card_roop li:nth-child(13) { background: url(../images/img_ft06.png) center/100% 100%; border-radius: 30px; }
+.card_roop li:nth-child(14) { background: url(../images/img_ft07.png) center/100% 100%; }
+
+.card_roop li:nth-child(2) a img,
+.card_roop li:nth-child(4) a img,
+.card_roop li:nth-child(5) a img,
+.card_roop li:nth-child(6) a img { width: 40px; height: 40px; }
+
+.card_roop li:nth-child(1) a,
+.card_roop li:nth-child(8) a { display: block; text-align: center; padding-top: 150px; color: #fff;  }
+
+.card_roop li:nth-child(2) a,
+.card_roop li:nth-child(9) a { display: flex; justify-content: space-around; align-items: center; color: #fff; padding-top: 220px; }
+.card_roop li:nth-child(4) a,
+.card_roop li:nth-child(11) a { display: flex; justify-content: space-around; align-items: center; padding-top: 220px; }
+.card_roop li:nth-child(5) a,
+.card_roop li:nth-child(12) a { display: flex; justify-content: space-around; align-items: center; padding-top: 220px; color: #fff; }
+.card_roop li:nth-child(6) a,
+.card_roop li:nth-child(13) a { display: flex; justify-content: space-around; align-items: center; padding-top: 220px; color: #fff; }
+.card_roop li:hover { background-size: 110% 110%;}
+
+footer { width: 100%; height: 700px; background-color: #232323; color: #ddd; }
+.footer_wrap { display: flex; padding-top: 130px; }
+.footer_wrap h3 { margin-left: 10%; }
+.footer_wrap>div { width: 60%; margin-left: 15%; display: flex; justify-content: start; }
+.footer_wrap>div button { background:none; border: none; text-align: left; }
+.footer_wrap>div h4 { font-size: 20px; color: #fff; margin-bottom: 40px; }
+.footer_wrap>div ul { font-size: 16px;}
+.footer_wrap>div ul li { line-height: 30px;}
+.footer_wrap>div ul li.f_bold { font-weight: bold; }
+.footer_wrap>div>div { margin-right: 11%; }
+.footer_wrap>div>div:last-child { margin-right: 0; }
+.footer_wrap>div ul li a:hover { color: #fff; }
+
+.f_bottom { margin-left: 35%; margin-top: 80px; font-size: 12px; color: #666; }
+.f_bottom ul { display: flex; }
+.f_bottom ul li { border-right: 1px solid #666; line-height: 15px; margin-right: 10px; padding-right: 10px; margin-bottom: 5px; }
+.f_bottom ul li:last-child { border-right: none;  margin-right: 0; padding-right: 0; }
+.f_bottom ul li:hover { color: #fff; }
+address { font-style: normal; margin-bottom: 10px; }
+.copyright { font-size: 14px; color: #999; }
+.copyright .blue { color: #1368FA; }
+
+/**/
+#sc_text { position: fixed; font-size: 100px; background-color: #000; color: #fff; left: 0; top: 0; z-index: 99999; }
